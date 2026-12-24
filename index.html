@@ -1,0 +1,68 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Трекер задач</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Трекер задач</h1>
+
+  <div class="motto">✨ Ты всё сможешь, главное начать!</div>
+
+  <form id="form">
+    <input id="input" placeholder="Что нужно сделать?">
+    <input id="due" type="date" aria-label="Срок">
+    <button>Добавить</button>
+  </form>
+<div class="dashboard">
+  <div class="stat">
+    <span>Всего задач</span>
+    <strong id="total-count">0</strong>
+  </div>
+
+  <div class="stat">
+    <span>Выполнено</span>
+    <strong id="completed-count">0</strong>
+  </div>
+
+  <div class="stat">
+    <span>Прогресс</span>
+    <strong id="progress-percent">0%</strong>
+  </div>
+
+  <div class="progress-bar">
+    <div id="progress-fill"></div>
+  </div>
+</div>
+  <div class="board">
+    <section>
+      <h2>
+        To Do
+        <span id="todo-count" class="count">0</span>
+      </h2>
+      <ul id="todo"></ul>
+    </section>
+
+    <section>
+      <h2>
+        In progress
+        <span id="progress-count" class="count">0</span>
+      </h2>
+      <ul id="in-progress"></ul>
+    </section>
+
+    <section>
+      <h2>
+        Done
+        <span id="done-count" class="count">0</span>
+      </h2>
+      <ul id="done"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
