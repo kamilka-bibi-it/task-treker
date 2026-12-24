@@ -1,49 +1,68 @@
-# Team Task Tracker
+# Task Tracker
 
-A web-based task management application designed to help teams organize their work, track progress, and collaborate more efficiently.
+A web-based task management application designed to help individuals and teams organize tasks, track progress, and manage workflows.
+
+## Application Preview
+
+![Task Tracker Screenshot](screenshots/photo_2026-12-24_19-51-21.jpg)
 
 ## About the Project
 
-Team Task Tracker is a personal learning project aimed at developing a simple and intuitive task management system for team collaboration.
+Task Tracker is a personal project developed to explore task management systems, user-friendly interfaces, and collaborative workflows.
 
-The application is being developed step by step, starting with the frontend and gradually expanding toward a multi-user system with task management, user roles, and shared data storage.
+The project starts with a frontend implementation and will gradually evolve into a multi-user task management application with role-based access and shared data storage.
+
+The main idea is to create a simple and intuitive workspace where teams can manage tasks, monitor progress, and collaborate more efficiently.
 
 ## Project Goals
 
 - Organize tasks in a structured workspace
-- Track task progress across different stages
-- Create a simple and user-friendly interface
-- Explore team collaboration and task management workflows
-- Practice frontend development and system design
+- Visualize task progress
+- Simplify task management
+- Explore team collaboration workflows
+- Design a system suitable for multiple users
+- Practice frontend development and system analysis
 
 ## Planned Features
 
-- Task creation and management
-- Kanban board with task status columns
+- Task creation and editing
+- Kanban board with workflow columns
 - Task assignment to team members
-- Role-based access (Admin, Task Manager, Team Member)
-- Moving tasks between columns
+- Role-based access control
+- Admin, Task Manager, and Team Member roles
+- Moving tasks between workflow stages
 - Shared workspace for multiple users
-- Data storage and synchronization using Supabase
+- Database integration and data synchronization
 
 ## Tech Stack
 
-- HTML5
-- CSS3
-- JavaScript
-- Git & GitHub
-- Netlify (planned deployment)
-- Supabase (planned backend and database)
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive interface |
+| JavaScript | Application logic |
+| Git | Version control |
+| GitHub | Source code and project management |
+| Netlify | Planned deployment |
+| Supabase | Planned backend and database |
 
 ## Project Status
 
 **In Development**
 
-The project currently includes the initial frontend structure and is being developed incrementally.
+The initial frontend is being developed. Backend integration, user authentication, and collaborative features are planned for future iterations.
 
-## Purpose
+## Learning Outcomes
 
-This project is part of my practical learning journey in IT, combining frontend development, business analysis, and the design of collaborative systems.
+This project helps me practice:
+
+- Frontend development
+- Git and GitHub workflows
+- System design fundamentals
+- Requirements analysis
+- User roles and access control
+- Workflow modeling
+- Building and improving a real-world application incrementally
 
 ## Author
 
@@ -53,4 +72,4 @@ GitHub: [kamika-bibi-it](https://github.com/kamika-bibi-it)
 
 ---
 
-More features and improvements will be added as the project evolves.
+*Building, learning, and improving one feature at a time.*
